@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<style>
+body{font-family:Arial;background:#f0f4f8}
+
+nav{background:#222;padding:12px;text-align:center}
+nav a{color:#fff;margin:10px;text-decoration:none}
+nav a:hover{color:#00bcd4}
+
+.hero{
+height:250px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1512499617640-c2f999098c01?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+font-size:2rem;
+}
+
+.section{
+padding:40px;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">About Smart Mobile Shop</div>
+
+<div class="section">
+<p>
+Smart Mobile Shop is your trusted destination for buying the latest smartphones.
+We offer top brands, affordable prices, and excellent customer service.
+</p>
+
+<div class="cards">
+<div class="card">📱 Wide Range of Phones</div>
+<div class="card">💰 Affordable Pricing</div>
+<div class="card">🚚 Fast Delivery</div>
+<div class="card">🤝 Trusted Service</div>
+</div>
+</div>
+
+</body>
+</html>
